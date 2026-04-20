@@ -1,0 +1,6 @@
+@ApiIntencionPago_HostAddress = http://localhost:5268
+
+GET {{ApiIntencionPago_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
